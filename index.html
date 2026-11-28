@@ -150,6 +150,8 @@ footer .wrap{display:flex;flex-direction:column;gap:10px}
 .cpic>svg{display:block;width:100%;height:100%}
 .cpic img{display:block;width:100%;height:100%;object-fit:cover}
 .cpic.two{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.cpic.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px}
+.cpic{contain:size}.cpic.two,.cpic.three{grid-template-rows:100%}.cpic img{min-height:0}
 .flag{position:absolute;left:16px;bottom:-18px;width:58px;border-radius:6px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,.25);border:2px solid var(--surface);line-height:0;background:var(--surface)}
 .flag svg{display:block;width:100%;height:auto}
 .cbody{padding:30px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
@@ -585,7 +587,7 @@ function renderC(){
   $("#cgrid").innerHTML=C.filter(function(c){return filt==="all"||c.r.indexOf(filt)>-1}).map(function(c){
     var art=(typeof SCENE!=="undefined"&&SCENE[c.n])?SCENE[c.n]():"",fl=(typeof FLAG!=="undefined"&&FLAG[c.n])||"";
     var ph=PH[c.n],pic=ph?ph.map(function(p){return '<img src="'+p[0]+'" alt="'+p[1]+'" loading="lazy" style="object-position:'+p[2]+'">'}).join(""):'<svg viewBox="0 0 320 170" role="img" aria-label="Illustration of a landmark in '+c.n+'">'+art+'</svg>';
-    return '<article class="card"><figure class="cpic'+(ph&&ph.length>1?' two':'')+'">'+pic+'<span class="flag" role="img" aria-label="Flag of '+c.n+'">'+fl+'</span></figure><div class="cbody"><h3>'+c.n+'</h3><div class="tags">'+c.r.map(function(x){return'<span class="tag">'+(x==="study"?"Study":"Work")+'</span>'}).join("")+'</div><p>'+c.p+'</p><a class="lnk" href="'+c.u+'" target="_blank" rel="noopener">Official source: '+c.s+' &rarr;</a></div></article>'}).join("");
+    return '<article class="card"><figure class="cpic'+(ph&&ph.length>2?' three':ph&&ph.length>1?' two':'')+'">'+pic+'<span class="flag" role="img" aria-label="Flag of '+c.n+'">'+fl+'</span></figure><div class="cbody"><h3>'+c.n+'</h3><div class="tags">'+c.r.map(function(x){return'<span class="tag">'+(x==="study"?"Study":"Work")+'</span>'}).join("")+'</div><p>'+c.p+'</p><a class="lnk" href="'+c.u+'" target="_blank" rel="noopener">Official source: '+c.s+' &rarr;</a></div></article>'}).join("");
 }
 document.querySelectorAll("#chips .chip").forEach(function(b){b.onclick=function(){filt=b.dataset.f;
   document.querySelectorAll("#chips .chip").forEach(function(x){x.setAttribute("aria-pressed",x===b)});renderC()}});
