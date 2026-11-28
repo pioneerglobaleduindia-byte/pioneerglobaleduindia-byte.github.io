@@ -331,6 +331,16 @@ footer .wrap{display:flex;flex-direction:column;gap:10px}
 .dircard li b{color:var(--fg)}
 .dirchips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .dirchips span{background:var(--pop);color:var(--pop-fg);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.unibar{background:linear-gradient(90deg,var(--brand),var(--cyan));color:#fff;padding:14px 0 16px;overflow:hidden}
+.unilabel{text-align:center;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;opacity:.95}
+.unitrack{display:flex;width:max-content;animation:unislide 70s linear infinite}
+.unibar:hover .unitrack{animation-play-state:paused}
+.unimove{display:flex;gap:12px;padding-right:12px}
+.uni{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 16px;font-weight:600;font-size:15px}
+.uni i{font-style:normal}
+@keyframes unislide{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.unitrack{animation:none}}
+
 @media (max-width:820px){.dirwrap{grid-template-columns:1fr}.dirnote{font-size:16px;padding:22px}}
 </style>
 
@@ -362,6 +372,10 @@ footer .wrap{display:flex;flex-direction:column;gap:10px}
   </div>
 </div></section>
 
+<div class="unibar" aria-label="Top universities around the world">
+  <p class="unilabel">🎓 Top universities around the world</p>
+  <div class="unitrack"><div class="unimove"><span class="uni"><i aria-hidden="true">🇺🇸</i>Harvard University</span><span class="uni"><i aria-hidden="true">🇬🇧</i>University of Oxford</span><span class="uni"><i aria-hidden="true">🇨🇦</i>University of Toronto</span><span class="uni"><i aria-hidden="true">🇦🇺</i>University of Melbourne</span><span class="uni"><i aria-hidden="true">🇳🇿</i>University of Auckland</span><span class="uni"><i aria-hidden="true">🇮🇪</i>Trinity College Dublin</span><span class="uni"><i aria-hidden="true">🇩🇪</i>Technical University of Munich</span><span class="uni"><i aria-hidden="true">🇫🇷</i>Sorbonne University</span><span class="uni"><i aria-hidden="true">🇮🇹</i>Politecnico di Milano</span><span class="uni"><i aria-hidden="true">🇪🇸</i>University of Barcelona</span><span class="uni"><i aria-hidden="true">🇩🇰</i>University of Copenhagen</span><span class="uni"><i aria-hidden="true">🇵🇱</i>University of Warsaw</span><span class="uni"><i aria-hidden="true">🇨🇿</i>Charles University</span><span class="uni"><i aria-hidden="true">🇸🇬</i>National University of Singapore</span><span class="uni"><i aria-hidden="true">🇲🇾</i>Universiti Malaya</span><span class="uni"><i aria-hidden="true">🇦🇪</i>Khalifa University</span><span class="uni"><i aria-hidden="true">🇺🇸</i>Stanford University</span><span class="uni"><i aria-hidden="true">🇬🇧</i>University of Cambridge</span><span class="uni"><i aria-hidden="true">🇨🇦</i>University of British Columbia</span><span class="uni"><i aria-hidden="true">🇦🇺</i>University of Sydney</span><span class="uni"><i aria-hidden="true">🇬🇧</i>Imperial College London</span><span class="uni"><i aria-hidden="true">🇺🇸</i>MIT</span></div><div class="unimove" aria-hidden="true"><span class="uni"><i aria-hidden="true">🇺🇸</i>Harvard University</span><span class="uni"><i aria-hidden="true">🇬🇧</i>University of Oxford</span><span class="uni"><i aria-hidden="true">🇨🇦</i>University of Toronto</span><span class="uni"><i aria-hidden="true">🇦🇺</i>University of Melbourne</span><span class="uni"><i aria-hidden="true">🇳🇿</i>University of Auckland</span><span class="uni"><i aria-hidden="true">🇮🇪</i>Trinity College Dublin</span><span class="uni"><i aria-hidden="true">🇩🇪</i>Technical University of Munich</span><span class="uni"><i aria-hidden="true">🇫🇷</i>Sorbonne University</span><span class="uni"><i aria-hidden="true">🇮🇹</i>Politecnico di Milano</span><span class="uni"><i aria-hidden="true">🇪🇸</i>University of Barcelona</span><span class="uni"><i aria-hidden="true">🇩🇰</i>University of Copenhagen</span><span class="uni"><i aria-hidden="true">🇵🇱</i>University of Warsaw</span><span class="uni"><i aria-hidden="true">🇨🇿</i>Charles University</span><span class="uni"><i aria-hidden="true">🇸🇬</i>National University of Singapore</span><span class="uni"><i aria-hidden="true">🇲🇾</i>Universiti Malaya</span><span class="uni"><i aria-hidden="true">🇦🇪</i>Khalifa University</span><span class="uni"><i aria-hidden="true">🇺🇸</i>Stanford University</span><span class="uni"><i aria-hidden="true">🇬🇧</i>University of Cambridge</span><span class="uni"><i aria-hidden="true">🇨🇦</i>University of British Columbia</span><span class="uni"><i aria-hidden="true">🇦🇺</i>University of Sydney</span><span class="uni"><i aria-hidden="true">🇬🇧</i>Imperial College London</span><span class="uni"><i aria-hidden="true">🇺🇸</i>MIT</span></div></div>
+</div>
 <footer><div class="wrap">
   <b style="color:var(--fg)">Pioneer Global Education · Fly with us</b>
   <p>Agency registration no.: DL-10-011-4868</p>
